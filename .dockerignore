@@ -1,0 +1,10 @@
+.venv
+.env
+.env.example
+*.log
+__pycache__
+*.pyc
+smoke_test.py
+setup_openlivery.ps1
+run.ps1
+.git
